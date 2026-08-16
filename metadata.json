@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Max Félix - Nutrição & Emagrecimento",
+  "description": "Landing page de alta conversão para o Nutricionista Esportivo e Clínico Dr. Max Félix (CRN-49736), especialista em emagrecimento e hipertrofia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
